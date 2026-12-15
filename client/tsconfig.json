@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "baseUrl": ".",
+    "paths": {
+      "exifr": ["./node_modules/exifr"],
+      "@zxcvbn-ts/core": ["./node_modules/@zxcvbn-ts/core"],
+      "@zxcvbn-ts/language-common": ["./node_modules/@zxcvbn-ts/language-common"],
+      "@zxcvbn-ts/language-en": ["./node_modules/@zxcvbn-ts/language-en"],
+      "pdf-lib": ["./node_modules/pdf-lib"],
+      "jszip": ["./node_modules/jszip"],
+      "pdfjs-dist": ["./node_modules/pdfjs-dist"],
+      "pdfjs-dist/*": ["./node_modules/pdfjs-dist/*"]
+    }
+  },
+  "include": ["src", "../shared", "../credentials/client", "../privacy/client"]
+}
